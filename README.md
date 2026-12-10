@@ -128,11 +128,20 @@ Command Palette.
 
 ### Step 6: Install Dependencies
 
-Run the following command:
+Open the VS Code terminal and run the appropriate command for your operating system.
 
-```bash
+**Windows:**
+
+```powershell
 python -m pip install -r requirements.txt
 ```
+
+**macOS:**
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
 
 This installs the required Python libraries:
 
@@ -144,26 +153,36 @@ This installs the required Python libraries:
 
 ### Step 7: Prepare the Datasets
 
-Make sure both CSV files are located inside the data folder.
+Make sure both CSV files are located inside the `data` folder.
 
 The filenames must match exactly:
 
-    data/water_potability.csv
-    data/waterQuality1.csv
+```text
+data/water_potability.csv
+data/waterQuality1.csv
+```
 
-If the datasets are not included in the repository, download
-them using the Kaggle links provided above and place them
-inside the data folder.
+If the datasets are not included in the repository, download them using the Kaggle links provided above and place them inside the `data` folder.
 
 Do not change the column names inside either dataset.
 
 ### Step 8: Run the Project
 
-Run the following command in the VS Code terminal:
+Make sure the VS Code terminal is inside the main project folder containing `main.py`.
 
-```bash
+**Windows:**
+
+```powershell
 python main.py
 ```
+
+**macOS:**
+
+```bash
+python3 main.py
+```
+
+If `python` is not recognized on Windows, use `py` instead in both the dependency installation and execution commands.
 
 The main program automatically performs the following steps
 for both datasets:
