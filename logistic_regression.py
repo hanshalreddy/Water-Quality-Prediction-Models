@@ -30,7 +30,6 @@ def logistic_regression(X_train, X_test, y_train, y_test, folder):
         "Default Logistic Regression", y_test, lr_default_pred
     )
 
-    # Cross-validation
     lr_cv_scores = cross_val_score(
         lr_default, X_train, y_train,
         cv=5, scoring="balanced_accuracy"
