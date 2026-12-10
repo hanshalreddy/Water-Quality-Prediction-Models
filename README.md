@@ -41,129 +41,6 @@ of water, such as ammonia, arsenic, bacteria, lead, and mercury.
 Source:
 https://www.kaggle.com/datasets/mssmartypants/water-quality
 
-## Machine Learning Models
-
-The following models are implemented in this project:
-
-- Majority-Class Baseline
-- Logistic Regression
-- K-Nearest Neighbors (KNN)
-- Decision Tree
-- Random Forest
-
-The majority-class baseline is used as a benchmark to determine
-whether the machine learning models improve upon simply predicting
-the most common class.
-
-## Methodology
-
-### Data Cleaning and Preprocessing
-
-- Check for missing values.
-- Check for and remove duplicate records.
-- Remove records with invalid target values.
-- Replace missing feature values using mean imputation.
-- Standardize features for logistic regression and KNN.
-- Split each dataset into 80% training data and 20% testing data.
-
-Mean imputation and standardization are performed using pipelines
-to prevent data leakage during training and cross-validation.
-
-### Exploratory Data Analysis
-
-We use the following visualizations and statistics to understand
-our datasets:
-
-- Summary statistics
-- Class distribution graphs
-- Missing value graphs
-- Correlation heatmaps
-- Feature distribution boxplots
-
-### Model Training and Hyperparameter Tuning
-
-Each machine learning model is trained using the training dataset.
-We perform 5-fold cross-validation and use GridSearchCV to determine
-the best hyperparameters for each model.
-
-Balanced accuracy is used during cross-validation and hyperparameter
-tuning because both datasets contain class imbalance.
-
-We compare the performance of the default and tuned versions
-of each model using the same testing dataset.
-
-### Feature Engineering
-
-For the first dataset, we create a feature representing the
-absolute difference between the pH value and a neutral pH of 7.
-
-For the second dataset, we apply logarithmic transformations
-to selected concentration features.
-
-We compare the performance of random forest using the original
-features and the additional engineered features.
-
-### Feature Importance
-
-We analyze logistic regression coefficients and random forest
-feature importance to determine which water quality features
-contribute most to model predictions.
-
-## Evaluation Metrics
-
-We evaluate our models using:
-
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Balanced Accuracy
-- Cross-validation scores
-- Confusion matrices
-
-These metrics allow us to compare model performance while
-accounting for class imbalance and incorrect predictions.
-
-## Project Structure
-
-    Water-Quality-Prediction/
-    |
-    |-- data/
-    |   |-- water_potability.csv
-    |   |-- waterQuality1.csv
-    |
-    |-- preprocessing.py
-    |-- eda.py
-    |-- baseline.py
-    |-- logistic_regression.py
-    |-- knn.py
-    |-- decision_tree.py
-    |-- random_forest.py
-    |-- evaluation.py
-    |-- main.py
-    |-- requirements.txt
-    |-- README.md
-    |-- .gitignore
-
-The results folder is automatically created when the program runs.
-
-## File Descriptions
-
-| File | Description |
-|---|---|
-| preprocessing.py | Data loading, cleaning, splitting, and feature engineering |
-| eda.py | Exploratory data analysis and visualizations |
-| baseline.py | Majority-class baseline model |
-| logistic_regression.py | Logistic regression training, tuning, and coefficient analysis |
-| knn.py | KNN training and hyperparameter tuning |
-| decision_tree.py | Decision tree training and hyperparameter tuning |
-| random_forest.py | Random forest training, tuning, feature importance, and feature engineering experiment |
-| evaluation.py | Evaluation metrics, confusion matrices, and model comparison |
-| main.py | Runs the complete project on both datasets |
-| requirements.txt | Required Python libraries and versions |
-| README.md | Project documentation and running instructions |
-| .gitignore | Excludes unnecessary generated files from GitHub |
-
 ## Installation and Running Instructions
 
 ### Step 1: Install Required Software
@@ -381,6 +258,128 @@ of appearing in separate windows.
 
 Open the results folder to view the generated graphs.
 
+## Machine Learning Models
+
+The following models are implemented in this project:
+
+- Majority-Class Baseline
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Decision Tree
+- Random Forest
+
+The majority-class baseline is used as a benchmark to determine
+whether the machine learning models improve upon simply predicting
+the most common class.
+
+## Methodology
+
+### Data Cleaning and Preprocessing
+
+- Check for missing values.
+- Check for and remove duplicate records.
+- Remove records with invalid target values.
+- Replace missing feature values using mean imputation.
+- Standardize features for logistic regression and KNN.
+- Split each dataset into 80% training data and 20% testing data.
+
+Mean imputation and standardization are performed using pipelines
+to prevent data leakage during training and cross-validation.
+
+### Exploratory Data Analysis
+
+We use the following visualizations and statistics to understand
+our datasets:
+
+- Summary statistics
+- Class distribution graphs
+- Missing value graphs
+- Correlation heatmaps
+- Feature distribution boxplots
+
+### Model Training and Hyperparameter Tuning
+
+Each machine learning model is trained using the training dataset.
+We perform 5-fold cross-validation and use GridSearchCV to determine
+the best hyperparameters for each model.
+
+Balanced accuracy is used during cross-validation and hyperparameter
+tuning because both datasets contain class imbalance.
+
+We compare the performance of the default and tuned versions
+of each model using the same testing dataset.
+
+### Feature Engineering
+
+For the first dataset, we create a feature representing the
+absolute difference between the pH value and a neutral pH of 7.
+
+For the second dataset, we apply logarithmic transformations
+to selected concentration features.
+
+We compare the performance of random forest using the original
+features and the additional engineered features.
+
+### Feature Importance
+
+We analyze logistic regression coefficients and random forest
+feature importance to determine which water quality features
+contribute most to model predictions.
+
+## Evaluation Metrics
+
+We evaluate our models using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Balanced Accuracy
+- Cross-validation scores
+- Confusion matrices
+
+These metrics allow us to compare model performance while
+accounting for class imbalance and incorrect predictions.
+
+## Project Structure
+
+    Water-Quality-Prediction/
+    |
+    |-- data/
+    |   |-- water_potability.csv
+    |   |-- waterQuality1.csv
+    |
+    |-- preprocessing.py
+    |-- eda.py
+    |-- baseline.py
+    |-- logistic_regression.py
+    |-- knn.py
+    |-- decision_tree.py
+    |-- random_forest.py
+    |-- evaluation.py
+    |-- main.py
+    |-- requirements.txt
+    |-- README.md
+    |-- .gitignore
+
+The results folder is automatically created when the program runs.
+
+## File Descriptions
+
+| File | Description |
+|---|---|
+| preprocessing.py | Data loading, cleaning, splitting, and feature engineering |
+| eda.py | Exploratory data analysis and visualizations |
+| baseline.py | Majority-class baseline model |
+| logistic_regression.py | Logistic regression training, tuning, and coefficient analysis |
+| knn.py | KNN training and hyperparameter tuning |
+| decision_tree.py | Decision tree training and hyperparameter tuning |
+| random_forest.py | Random forest training, tuning, feature importance, and feature engineering experiment |
+| evaluation.py | Evaluation metrics, confusion matrices, and model comparison |
+| main.py | Runs the complete project on both datasets |
+| requirements.txt | Required Python libraries and versions |
+| README.md | Project documentation and running instructions |
+| .gitignore | Excludes unnecessary generated files from GitHub |
 
 
 
