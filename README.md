@@ -99,7 +99,7 @@ Python 3.12 is recommended for this project.
 ### Step 5: Create a Virtual Environment
 
 A virtual environment is recommended to keep the project's
-Python libraries separate from other projects.
+Python libraries separate from other projects. It is optional however.
 
 For Windows:
 
