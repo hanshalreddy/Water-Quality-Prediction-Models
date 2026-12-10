@@ -27,12 +27,6 @@ predictions?
 
 ### Dataset 1: Water Potability
 
-- 3,276 water samples
-- 9 input features
-- Target variable: Potability
-- 0 represents non-potable water
-- 1 represents potable water
-
 The features include pH, hardness, solids, chloramines, sulfate,
 conductivity, organic carbon, trihalomethanes, and turbidity.
 
@@ -41,21 +35,11 @@ https://www.kaggle.com/datasets/adityakadiwal/water-potability
 
 ### Dataset 2: Water Quality
 
-- 7,999 original water samples
-- 20 input features
-- Target variable: is_safe
-- 0 represents unsafe water
-- 1 represents safe water
-
 The features include different chemical and biological properties
 of water, such as ammonia, arsenic, bacteria, lead, and mercury.
 
 Source:
 https://www.kaggle.com/datasets/mssmartypants/water-quality
-
-The two datasets are analyzed separately because they contain
-different water quality measurements. Using both datasets allows
-us to compare model performance across different sets of features.
 
 ## Machine Learning Models
 
@@ -397,57 +381,8 @@ of appearing in separate windows.
 
 Open the results folder to view the generated graphs.
 
-## Division of Work
 
-### Shruti Sonavane
 
-- Data loading and cleaning
-- Exploratory data analysis
-- Data preprocessing
-- Feature standardization
-- Logistic regression
-- Logistic regression coefficient analysis
-- K-nearest neighbors
-- Cross-validation and hyperparameter tuning for her models
-- Main program integration
-
-### Hanshal Chandrashekara Reddy
-
-- Majority-class baseline
-- Decision tree
-- Random forest
-- Cross-validation and hyperparameter tuning for his models
-- Random forest feature importance
-- Feature engineering experiment
-- Model evaluation
-- Model comparison
-- Project documentation
-
-### Shared Responsibilities
-
-- Reviewing and interpreting model results
-- Testing the complete project
-- GitHub collaboration
-- Completing the final project report
-- Recording the project presentation
-- Reviewing the final submission
-
-## Limitations
-
-Both datasets contain class imbalance, which may affect model
-performance.
-
-The datasets contain different features and may have different
-collection and labeling methods. Therefore, differences in
-model performance may be influenced by the characteristics
-of each dataset.
-
-Feature importance and correlation do not necessarily establish
-causation.
-
-Our models are intended for educational and analytical purposes
-and should not be used as a replacement for actual water
-quality testing.
 
 ## References
 
