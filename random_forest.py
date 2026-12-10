@@ -62,7 +62,6 @@ def random_forest(X_train, X_test, y_train, y_test, folder):
 
     tuned_results["CV Score"] = grid_search.best_score_
 
-    # Feature importance
     feature_importance = pd.DataFrame({
         "Feature": X_train.columns,
         "Importance": rf_tuned.named_steps["model"].feature_importances_
