@@ -1,4 +1,3 @@
-
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler
